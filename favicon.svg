@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" fill="#060108" rx="4"/>
-  <!-- Crystal shard / force fragment -->
-  <polygon points="16,4 22,12 19,28 16,24 13,28 10,12" fill="#1A0A2E" stroke="#7B3FC4" stroke-width="1.2" stroke-linejoin="round"/>
-  <polygon points="16,4 22,12 16,18" fill="#3A1A5E" stroke="#9B5FE4" stroke-width="0.8"/>
-  <polygon points="16,4 10,12 16,18" fill="#2A0E48"/>
-  <!-- Force glow core -->
-  <ellipse cx="16" cy="16" rx="2" ry="3" fill="#C084FC" opacity="0.8"/>
-</svg>

@@ -1,0 +1,1743 @@
+[
+  {
+    "id": "tessa-defiance-poster",
+    "public_filename": "tessa-defiance-poster",
+    "title": "Tessa Vess — Defiance",
+    "character": [
+      "Tessa Vess"
+    ],
+    "location": "gothic ruins",
+    "category": "promo-poster",
+    "orientation": "portrait",
+    "aspect": "portrait",
+    "fit": "contain",
+    "position": "center",
+    "presentation": "poster",
+    "spoiler_level": "safe",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "Tessa Vess stands in black rose armor beneath fractured violet light; the poster reads, “You don’t own me.”",
+    "source_shot_id": null,
+    "width": 1055,
+    "height": 1491,
+    "source_sha256": "952ba39e2d8986d8d57b05962f665d5df6feddf8a074dfffdc206790fa4d16a7",
+    "variants": {
+      "avif": [
+        {
+          "width": 480,
+          "src": "/media/tessa-defiance-poster-952ba39e2d-480w.avif"
+        },
+        {
+          "width": 768,
+          "src": "/media/tessa-defiance-poster-952ba39e2d-768w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/tessa-defiance-poster-952ba39e2d-1024w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 480,
+          "src": "/media/tessa-defiance-poster-952ba39e2d-480w.webp"
+        },
+        {
+          "width": 768,
+          "src": "/media/tessa-defiance-poster-952ba39e2d-768w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/tessa-defiance-poster-952ba39e2d-1024w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1024,
+      "src": "/media/tessa-defiance-poster-952ba39e2d-1024w.jpg"
+    }
+  },
+  {
+    "id": "arkenbane-awakening",
+    "public_filename": "arkenbane-awakening",
+    "title": "The Arkenbane",
+    "character": [],
+    "location": "unknown ruin",
+    "category": "relic",
+    "orientation": "square",
+    "aspect": "square",
+    "fit": "contain",
+    "position": "center",
+    "presentation": "relic-card",
+    "spoiler_level": "safe",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "The jagged Arkenbane polearm stands above a crimson-lit ruin, its fractured core glowing like a wound.",
+    "source_shot_id": null,
+    "width": 1254,
+    "height": 1254,
+    "source_sha256": "c9e37101678281cebcf41617fad9ce8a0398db7e63fc72bfc37dcc2b762e0996",
+    "variants": {
+      "avif": [
+        {
+          "width": 480,
+          "src": "/media/arkenbane-awakening-c9e3710167-480w.avif"
+        },
+        {
+          "width": 800,
+          "src": "/media/arkenbane-awakening-c9e3710167-800w.avif"
+        },
+        {
+          "width": 1200,
+          "src": "/media/arkenbane-awakening-c9e3710167-1200w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 480,
+          "src": "/media/arkenbane-awakening-c9e3710167-480w.webp"
+        },
+        {
+          "width": 800,
+          "src": "/media/arkenbane-awakening-c9e3710167-800w.webp"
+        },
+        {
+          "width": 1200,
+          "src": "/media/arkenbane-awakening-c9e3710167-1200w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1200,
+      "src": "/media/arkenbane-awakening-c9e3710167-1200w.jpg"
+    }
+  },
+  {
+    "id": "tessa-choice-quote",
+    "public_filename": "tessa-choice-quote",
+    "title": "Whatever I Choose",
+    "character": [
+      "Tessa Vess"
+    ],
+    "location": "fractured reflection",
+    "category": "quote-card",
+    "orientation": "square",
+    "aspect": "square",
+    "fit": "contain",
+    "position": "center",
+    "presentation": "quote-card",
+    "spoiler_level": "safe",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "Tessa Vess appears through violet mirror shards beside the verified line, “I am whatever I choose to be.”",
+    "source_shot_id": null,
+    "width": 1254,
+    "height": 1254,
+    "source_sha256": "6b05757068962a84079d322aa2792ff90ad9383e1f39336380f3a9fa7a457e08",
+    "variants": {
+      "avif": [
+        {
+          "width": 480,
+          "src": "/media/tessa-choice-quote-6b05757068-480w.avif"
+        },
+        {
+          "width": 800,
+          "src": "/media/tessa-choice-quote-6b05757068-800w.avif"
+        },
+        {
+          "width": 1200,
+          "src": "/media/tessa-choice-quote-6b05757068-1200w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 480,
+          "src": "/media/tessa-choice-quote-6b05757068-480w.webp"
+        },
+        {
+          "width": 800,
+          "src": "/media/tessa-choice-quote-6b05757068-800w.webp"
+        },
+        {
+          "width": 1200,
+          "src": "/media/tessa-choice-quote-6b05757068-1200w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1200,
+      "src": "/media/tessa-choice-quote-6b05757068-1200w.jpg"
+    }
+  },
+  {
+    "id": "tessa-character-poster",
+    "public_filename": "tessa-character-poster",
+    "title": "Tessa Vess",
+    "character": [
+      "Tessa Vess"
+    ],
+    "location": "gothic ruins",
+    "category": "character",
+    "orientation": "portrait",
+    "aspect": "portrait",
+    "fit": "contain",
+    "position": "center",
+    "presentation": "poster",
+    "spoiler_level": "safe",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "Official Tessa Vess character poster: a red-skinned, white-haired woman in black rose armor beneath a violet eclipse.",
+    "source_shot_id": null,
+    "width": 1024,
+    "height": 1536,
+    "source_sha256": "d7f535e5669231e72580b625cbb58622794a20aab26470335803332c7c22e139",
+    "variants": {
+      "avif": [
+        {
+          "width": 480,
+          "src": "/media/tessa-character-poster-d7f535e566-480w.avif"
+        },
+        {
+          "width": 768,
+          "src": "/media/tessa-character-poster-d7f535e566-768w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/tessa-character-poster-d7f535e566-1024w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 480,
+          "src": "/media/tessa-character-poster-d7f535e566-480w.webp"
+        },
+        {
+          "width": 768,
+          "src": "/media/tessa-character-poster-d7f535e566-768w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/tessa-character-poster-d7f535e566-1024w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1024,
+      "src": "/media/tessa-character-poster-d7f535e566-1024w.jpg"
+    }
+  },
+  {
+    "id": "zaebhen-character-poster",
+    "public_filename": "zaebhen-character-poster",
+    "title": "Zae’Bhen",
+    "character": [
+      "Zae’Bhen"
+    ],
+    "location": "gothic corridor",
+    "category": "character",
+    "orientation": "portrait",
+    "aspect": "portrait",
+    "fit": "contain",
+    "position": "center",
+    "presentation": "poster",
+    "spoiler_level": "teaser",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "Official Zae’Bhen character poster: a black-haired, red-skinned hunter in severe black armor carrying a double-ended crimson weapon.",
+    "source_shot_id": null,
+    "width": 1024,
+    "height": 1536,
+    "source_sha256": "9dd3a6b0058f0c763888be5cb433ba8af2b69935b78416e39a0628c698c6b22e",
+    "variants": {
+      "avif": [
+        {
+          "width": 480,
+          "src": "/media/zaebhen-character-poster-9dd3a6b005-480w.avif"
+        },
+        {
+          "width": 768,
+          "src": "/media/zaebhen-character-poster-9dd3a6b005-768w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/zaebhen-character-poster-9dd3a6b005-1024w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 480,
+          "src": "/media/zaebhen-character-poster-9dd3a6b005-480w.webp"
+        },
+        {
+          "width": 768,
+          "src": "/media/zaebhen-character-poster-9dd3a6b005-768w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/zaebhen-character-poster-9dd3a6b005-1024w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1024,
+      "src": "/media/zaebhen-character-poster-9dd3a6b005-1024w.jpg"
+    }
+  },
+  {
+    "id": "zigg-character-poster",
+    "public_filename": "zigg-character-poster",
+    "title": "Zigg",
+    "character": [
+      "Zigg"
+    ],
+    "location": "Kyber Wards overlook",
+    "category": "character",
+    "orientation": "portrait",
+    "aspect": "portrait",
+    "fit": "contain",
+    "position": "center",
+    "presentation": "poster",
+    "spoiler_level": "safe",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "Official Zigg character poster: a small midnight-blue feline Nyxoth with huge ears, red eyes, luminous ribs, and a crimson chest core.",
+    "source_shot_id": null,
+    "width": 1024,
+    "height": 1536,
+    "source_sha256": "8b23e7765dfd4336b69533bf227c72d02c6d274855455e803fde47e9b60d0fee",
+    "variants": {
+      "avif": [
+        {
+          "width": 480,
+          "src": "/media/zigg-character-poster-8b23e7765d-480w.avif"
+        },
+        {
+          "width": 768,
+          "src": "/media/zigg-character-poster-8b23e7765d-768w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/zigg-character-poster-8b23e7765d-1024w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 480,
+          "src": "/media/zigg-character-poster-8b23e7765d-480w.webp"
+        },
+        {
+          "width": 768,
+          "src": "/media/zigg-character-poster-8b23e7765d-768w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/zigg-character-poster-8b23e7765d-1024w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1024,
+      "src": "/media/zigg-character-poster-8b23e7765d-1024w.jpg"
+    }
+  },
+  {
+    "id": "vero-character-poster",
+    "public_filename": "vero-character-poster",
+    "title": "Vero Kaan",
+    "character": [
+      "Vero Kaan"
+    ],
+    "location": "Kyber Wards",
+    "category": "character",
+    "orientation": "portrait",
+    "aspect": "portrait",
+    "fit": "contain",
+    "position": "center",
+    "presentation": "poster",
+    "spoiler_level": "safe",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "Official Vero Kaan character poster: a composed silver-haired seeker in dark practical robes before a fractured violet sky.",
+    "source_shot_id": null,
+    "width": 1024,
+    "height": 1536,
+    "source_sha256": "1f225146f021294656c5a31a7f565900afd5ed9797ba7ceb64f13d4946656ad0",
+    "variants": {
+      "avif": [
+        {
+          "width": 480,
+          "src": "/media/vero-character-poster-1f225146f0-480w.avif"
+        },
+        {
+          "width": 768,
+          "src": "/media/vero-character-poster-1f225146f0-768w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/vero-character-poster-1f225146f0-1024w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 480,
+          "src": "/media/vero-character-poster-1f225146f0-480w.webp"
+        },
+        {
+          "width": 768,
+          "src": "/media/vero-character-poster-1f225146f0-768w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/vero-character-poster-1f225146f0-1024w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1024,
+      "src": "/media/vero-character-poster-1f225146f0-1024w.jpg"
+    }
+  },
+  {
+    "id": "arkenbane-signal",
+    "public_filename": "arkenbane-signal",
+    "title": "Signal: Arkenbane",
+    "character": [],
+    "location": "unknown ruin",
+    "category": "relic",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "contain",
+    "position": "center",
+    "presentation": "wide-promo",
+    "spoiler_level": "safe",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "Wide campaign art of the Arkenbane standing alone above crimson and violet ruins.",
+    "source_shot_id": null,
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "361538489e7d23d7ed00d8db1bac545f1faabc5c7f6da3742f386c928486dc42",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/arkenbane-signal-361538489e-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/arkenbane-signal-361538489e-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/arkenbane-signal-361538489e-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/arkenbane-signal-361538489e-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/arkenbane-signal-361538489e-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/arkenbane-signal-361538489e-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/arkenbane-signal-361538489e-1600w.jpg"
+    }
+  },
+  {
+    "id": "tessa-become-poster",
+    "public_filename": "tessa-become-poster",
+    "title": "I Decide What I Become",
+    "character": [
+      "Tessa Vess"
+    ],
+    "location": "gothic interior",
+    "category": "quote-card",
+    "orientation": "portrait",
+    "aspect": "portrait",
+    "fit": "contain",
+    "position": "center",
+    "presentation": "quote-card",
+    "spoiler_level": "safe",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "Tessa Vess holds the jagged Arkenbane beside the campaign line, “I decide what I become.”",
+    "source_shot_id": null,
+    "width": 1122,
+    "height": 1402,
+    "source_sha256": "aa22fc221c63b6bdd8c5598ed4a2b9d3e4beab1e605f6280646207a5aca490a2",
+    "variants": {
+      "avif": [
+        {
+          "width": 480,
+          "src": "/media/tessa-become-poster-aa22fc221c-480w.avif"
+        },
+        {
+          "width": 768,
+          "src": "/media/tessa-become-poster-aa22fc221c-768w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/tessa-become-poster-aa22fc221c-1024w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 480,
+          "src": "/media/tessa-become-poster-aa22fc221c-480w.webp"
+        },
+        {
+          "width": 768,
+          "src": "/media/tessa-become-poster-aa22fc221c-768w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/tessa-become-poster-aa22fc221c-1024w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1024,
+      "src": "/media/tessa-become-poster-aa22fc221c-1024w.jpg"
+    }
+  },
+  {
+    "id": "eclipse-omen",
+    "public_filename": "eclipse-omen",
+    "title": "The Voice Behind the World",
+    "character": [],
+    "location": "impossible ruins",
+    "category": "omen",
+    "orientation": "portrait",
+    "aspect": "portrait",
+    "fit": "contain",
+    "position": "center",
+    "presentation": "poster",
+    "spoiler_level": "teaser",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "A black eclipse hangs over impossible gothic ruins while mirror shards float around a lone distant figure.",
+    "source_shot_id": null,
+    "width": 1024,
+    "height": 1536,
+    "source_sha256": "c0773924349bcd93dd0165e40eb2e6d7a5d324c4c1c5bb53cb2d1d22c62b5bfc",
+    "variants": {
+      "avif": [
+        {
+          "width": 480,
+          "src": "/media/eclipse-omen-c077392434-480w.avif"
+        },
+        {
+          "width": 768,
+          "src": "/media/eclipse-omen-c077392434-768w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/eclipse-omen-c077392434-1024w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 480,
+          "src": "/media/eclipse-omen-c077392434-480w.webp"
+        },
+        {
+          "width": 768,
+          "src": "/media/eclipse-omen-c077392434-768w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/eclipse-omen-c077392434-1024w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1024,
+      "src": "/media/eclipse-omen-c077392434-1024w.jpg"
+    }
+  },
+  {
+    "id": "vero-tessa-relic",
+    "public_filename": "vero-tessa-relic",
+    "title": "The Seeker and the Relic",
+    "character": [
+      "Vero Kaan",
+      "Tessa Vess"
+    ],
+    "location": "fractured ruin",
+    "category": "promo-card",
+    "orientation": "square",
+    "aspect": "square",
+    "fit": "contain",
+    "position": "center",
+    "presentation": "quote-card",
+    "spoiler_level": "teaser",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "Vero Kaan and Tessa Vess are divided by a glowing relic and a violet eclipse in a square campaign card.",
+    "source_shot_id": null,
+    "width": 1254,
+    "height": 1254,
+    "source_sha256": "a1d0266a65c0614497dd52562320418cb18303c348d82828424a90c732ccb7da",
+    "variants": {
+      "avif": [
+        {
+          "width": 480,
+          "src": "/media/vero-tessa-relic-a1d0266a65-480w.avif"
+        },
+        {
+          "width": 800,
+          "src": "/media/vero-tessa-relic-a1d0266a65-800w.avif"
+        },
+        {
+          "width": 1200,
+          "src": "/media/vero-tessa-relic-a1d0266a65-1200w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 480,
+          "src": "/media/vero-tessa-relic-a1d0266a65-480w.webp"
+        },
+        {
+          "width": 800,
+          "src": "/media/vero-tessa-relic-a1d0266a65-800w.webp"
+        },
+        {
+          "width": 1200,
+          "src": "/media/vero-tessa-relic-a1d0266a65-1200w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1200,
+      "src": "/media/vero-tessa-relic-a1d0266a65-1200w.jpg"
+    }
+  },
+  {
+    "id": "ship-pursuit",
+    "public_filename": "ship-pursuit",
+    "title": "The Pursuit",
+    "character": [],
+    "location": "deep space",
+    "category": "film-still",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "cover",
+    "position": "center",
+    "presentation": "cinematic-still",
+    "spoiler_level": "safe",
+    "hero_candidate": true,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "A battered wedge-shaped ship flees through red fire across deep space.",
+    "source_shot_id": "SOTF_01_01",
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "b37108774d96e07eec8aa083bb485c9f4993d3bfdb3cf11f0bb85bc08ab8f7bd",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/ship-pursuit-b37108774d-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/ship-pursuit-b37108774d-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/ship-pursuit-b37108774d-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/ship-pursuit-b37108774d-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/ship-pursuit-b37108774d-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/ship-pursuit-b37108774d-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/ship-pursuit-b37108774d-1600w.jpg"
+    }
+  },
+  {
+    "id": "wards-descent",
+    "public_filename": "wards-descent",
+    "title": "Descent into the Wards",
+    "character": [],
+    "location": "Kyber Wards",
+    "category": "environment",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "cover",
+    "position": "center",
+    "presentation": "environment",
+    "spoiler_level": "safe",
+    "hero_candidate": true,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "A damaged ship descends over a scarred industrial wasteland at twilight, smoke and ember light cutting through the rain.",
+    "source_shot_id": "SOTF_02_01",
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "fa76490dee0d8549488ff9edecbbf69e54fa0bc791915c5f22e7d458d971c189",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/wards-descent-fa76490dee-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/wards-descent-fa76490dee-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/wards-descent-fa76490dee-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/wards-descent-fa76490dee-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/wards-descent-fa76490dee-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/wards-descent-fa76490dee-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/wards-descent-fa76490dee-1600w.jpg"
+    }
+  },
+  {
+    "id": "ship-wreck",
+    "public_filename": "ship-wreck",
+    "title": "After the Descent",
+    "character": [],
+    "location": "Kyber Wards outskirts",
+    "category": "environment",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "cover",
+    "position": "center",
+    "presentation": "environment",
+    "spoiler_level": "safe",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": false,
+    "EX_or_extended": false,
+    "alt_text": "The battered ship lies wrecked in black mud beneath storm clouds, smoke pouring from its hull.",
+    "source_shot_id": "SOTF_02_05",
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "feb7d8d6afdd49e5fdf42719f999433599d72785bf631c6df87186d5191a9af8",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/ship-wreck-feb7d8d6af-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/ship-wreck-feb7d8d6af-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/ship-wreck-feb7d8d6af-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/ship-wreck-feb7d8d6af-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/ship-wreck-feb7d8d6af-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/ship-wreck-feb7d8d6af-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/ship-wreck-feb7d8d6af-1600w.jpg"
+    }
+  },
+  {
+    "id": "kyber-wards-overlook",
+    "public_filename": "kyber-wards-overlook",
+    "title": "The Kyber Wards",
+    "character": [],
+    "location": "Kyber Wards",
+    "category": "environment",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "cover",
+    "position": "center",
+    "presentation": "environment",
+    "spoiler_level": "safe",
+    "hero_candidate": true,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "Ruined towers and distant industrial fires rise beyond a wet black plain in the Kyber Wards.",
+    "source_shot_id": "SOTF_02_10",
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "50e6d46b6470d2918b7a939d7fad7f9d606b71c57f6049a4cb6991d2a829e519",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/kyber-wards-overlook-50e6d46b64-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/kyber-wards-overlook-50e6d46b64-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/kyber-wards-overlook-50e6d46b64-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/kyber-wards-overlook-50e6d46b64-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/kyber-wards-overlook-50e6d46b64-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/kyber-wards-overlook-50e6d46b64-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/kyber-wards-overlook-50e6d46b64-1600w.jpg"
+    }
+  },
+  {
+    "id": "crystal-market",
+    "public_filename": "crystal-market",
+    "title": "Market Signal",
+    "character": [],
+    "location": "Kyber Wards market",
+    "category": "environment",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "cover",
+    "position": "center",
+    "presentation": "environment",
+    "spoiler_level": "safe",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": false,
+    "EX_or_extended": false,
+    "alt_text": "A rain-dark market stall glows with strange crimson crystals and scavenged machinery.",
+    "source_shot_id": "SOTF_03_07",
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "86569b212165b5cad82c23c03e7cbb9badd7a20b585cadca15903b5dbd2869f2",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/crystal-market-86569b2121-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/crystal-market-86569b2121-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/crystal-market-86569b2121-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/crystal-market-86569b2121-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/crystal-market-86569b2121-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/crystal-market-86569b2121-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/crystal-market-86569b2121-1600w.jpg"
+    }
+  },
+  {
+    "id": "rose-quartz-exterior",
+    "public_filename": "rose-quartz-exterior",
+    "title": "Rose Quartz",
+    "character": [],
+    "location": "Rose Quartz",
+    "category": "environment",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "cover",
+    "position": "center",
+    "presentation": "environment",
+    "spoiler_level": "safe",
+    "hero_candidate": true,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "The Rose Quartz glows crimson through rain and smoke beneath ruined black architecture.",
+    "source_shot_id": "SOTF_06_01",
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "3bb3f0252e95b63fef20bfd74548a7cd24c9cc99e5ee06bd2ea9a8fa6e139e13",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/rose-quartz-exterior-3bb3f0252e-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/rose-quartz-exterior-3bb3f0252e-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/rose-quartz-exterior-3bb3f0252e-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/rose-quartz-exterior-3bb3f0252e-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/rose-quartz-exterior-3bb3f0252e-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/rose-quartz-exterior-3bb3f0252e-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/rose-quartz-exterior-3bb3f0252e-1600w.jpg"
+    }
+  },
+  {
+    "id": "rose-quartz-interior",
+    "public_filename": "rose-quartz-interior",
+    "title": "Inside the Rose Quartz",
+    "character": [],
+    "location": "Rose Quartz",
+    "category": "environment",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "cover",
+    "position": "center",
+    "presentation": "environment",
+    "spoiler_level": "safe",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": false,
+    "EX_or_extended": false,
+    "alt_text": "A wide view into the Rose Quartz reveals red glass, shadowed balconies, a central stage, and a rain-wet floor.",
+    "source_shot_id": "SOTF_07_01",
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "aa3e1be722dff1df1c3103d0ecec714a59c144f1634aa9004f5a3dbbcbf09d3e",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/rose-quartz-interior-aa3e1be722-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/rose-quartz-interior-aa3e1be722-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/rose-quartz-interior-aa3e1be722-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/rose-quartz-interior-aa3e1be722-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/rose-quartz-interior-aa3e1be722-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/rose-quartz-interior-aa3e1be722-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/rose-quartz-interior-aa3e1be722-1600w.jpg"
+    }
+  },
+  {
+    "id": "vero-at-relic",
+    "public_filename": "vero-at-relic",
+    "title": "The Seeker",
+    "character": [
+      "Vero Kaan"
+    ],
+    "location": "Rose Quartz",
+    "category": "film-still",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "cover",
+    "position": "center",
+    "presentation": "cinematic-still",
+    "spoiler_level": "safe",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": false,
+    "EX_or_extended": false,
+    "alt_text": "Vero Kaan studies a crimson-lit relic across a crowded underworld table.",
+    "source_shot_id": "SOTF_08_03",
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "cc1ab8fb6f66297713f7df75735d67d5d6730dae17a57fc39b5e0c189db3217a",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/vero-at-relic-cc1ab8fb6f-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/vero-at-relic-cc1ab8fb6f-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/vero-at-relic-cc1ab8fb6f-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/vero-at-relic-cc1ab8fb6f-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/vero-at-relic-cc1ab8fb6f-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/vero-at-relic-cc1ab8fb6f-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/vero-at-relic-cc1ab8fb6f-1600w.jpg"
+    }
+  },
+  {
+    "id": "failed-disguise",
+    "public_filename": "failed-disguise",
+    "title": "Identity Inconclusive",
+    "character": [
+      "Tessa Vess"
+    ],
+    "location": "Rose Quartz",
+    "category": "signal",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "cover",
+    "position": "center",
+    "presentation": "cinematic-still",
+    "spoiler_level": "safe",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "Blue holographic fragments tear away from Tessa Vess, revealing red skin and white hair beneath the failed disguise.",
+    "source_shot_id": "SOTF_09_08",
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "2542b1e307c464e7cca0e419b8a302b481667e57f1a536acd62ff677216332b5",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/failed-disguise-2542b1e307-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/failed-disguise-2542b1e307-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/failed-disguise-2542b1e307-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/failed-disguise-2542b1e307-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/failed-disguise-2542b1e307-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/failed-disguise-2542b1e307-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/failed-disguise-2542b1e307-1600w.jpg"
+    }
+  },
+  {
+    "id": "tessa-stage-reveal",
+    "public_filename": "tessa-stage-reveal",
+    "title": "Tessa Vess Revealed",
+    "character": [
+      "Tessa Vess"
+    ],
+    "location": "Rose Quartz",
+    "category": "film-still",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "cover",
+    "position": "center",
+    "presentation": "cinematic-still",
+    "spoiler_level": "safe",
+    "hero_candidate": true,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "Tessa Vess stands alone amid the ruined red glow of the Rose Quartz as her disguise finally fails.",
+    "source_shot_id": "SOTF_09_10",
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "17abb364bf9d1575310c8e95edd8d974a83350c8bd83f21fe4b259de556c8a67",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/tessa-stage-reveal-17abb364bf-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/tessa-stage-reveal-17abb364bf-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/tessa-stage-reveal-17abb364bf-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/tessa-stage-reveal-17abb364bf-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/tessa-stage-reveal-17abb364bf-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/tessa-stage-reveal-17abb364bf-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/tessa-stage-reveal-17abb364bf-1600w.jpg"
+    }
+  },
+  {
+    "id": "tessa-corridor",
+    "public_filename": "tessa-corridor",
+    "title": "The Exit",
+    "character": [
+      "Tessa Vess"
+    ],
+    "location": "Rose Quartz back corridors",
+    "category": "film-still",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "cover",
+    "position": "center",
+    "presentation": "cinematic-still",
+    "spoiler_level": "safe",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": false,
+    "EX_or_extended": false,
+    "alt_text": "Tessa Vess moves through a narrow smoke-filled corridor lit by dim crimson lamps.",
+    "source_shot_id": "SOTF_10_01",
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "b1a1749c47b1b5569087f3eeef703b21decc7dddbca988d422b57058f70a4af7",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/tessa-corridor-b1a1749c47-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/tessa-corridor-b1a1749c47-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/tessa-corridor-b1a1749c47-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/tessa-corridor-b1a1749c47-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/tessa-corridor-b1a1749c47-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/tessa-corridor-b1a1749c47-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/tessa-corridor-b1a1749c47-1600w.jpg"
+    }
+  },
+  {
+    "id": "stolen-ship-night-ex",
+    "public_filename": "stolen-ship-night",
+    "title": "Stolen Ship",
+    "character": [],
+    "location": "Kyber Wards",
+    "category": "extended-broll",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "cover",
+    "position": "center",
+    "presentation": "cinematic-still",
+    "spoiler_level": "safe",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": false,
+    "EX_or_extended": true,
+    "alt_text": "A low wedge-shaped ship rests on wet black ground under red utility light and heavy rain.",
+    "source_shot_id": "SOTF_10_08",
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "44c197092577deadea22598f8f77155033fe3c43dc2109e13b15c8ae9dfd007f",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/stolen-ship-night-44c1970925-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/stolen-ship-night-44c1970925-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/stolen-ship-night-44c1970925-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/stolen-ship-night-44c1970925-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/stolen-ship-night-44c1970925-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/stolen-ship-night-44c1970925-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/stolen-ship-night-44c1970925-1600w.jpg"
+    }
+  },
+  {
+    "id": "ship-escapes-wards-ex",
+    "public_filename": "ship-escapes-wards",
+    "title": "Leaving the Wards",
+    "character": [],
+    "location": "Kyber Wards sky",
+    "category": "extended-broll",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "cover",
+    "position": "center",
+    "presentation": "cinematic-still",
+    "spoiler_level": "safe",
+    "hero_candidate": true,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": true,
+    "alt_text": "The battered ship cuts across a storm-dark world, blue engines bright above distant orange city light.",
+    "source_shot_id": "SOTF_10_16",
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "5504cb8b142424f9ec14e58d2fa3a24efcaee5c3078b8be7613c4a7d027f352d",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/ship-escapes-wards-5504cb8b14-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/ship-escapes-wards-5504cb8b14-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/ship-escapes-wards-5504cb8b14-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/ship-escapes-wards-5504cb8b14-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/ship-escapes-wards-5504cb8b14-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/ship-escapes-wards-5504cb8b14-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/ship-escapes-wards-5504cb8b14-1600w.jpg"
+    }
+  },
+  {
+    "id": "black-mirror-water",
+    "public_filename": "black-mirror-water",
+    "title": "Incorrect Reflection",
+    "character": [
+      "Tessa Vess"
+    ],
+    "location": "unknown",
+    "category": "omen",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "cover",
+    "position": "center",
+    "presentation": "environment",
+    "spoiler_level": "teaser",
+    "hero_candidate": true,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "Tessa Vess stands alone on endless black reflective water beneath violet fractures and a distant cold light.",
+    "source_shot_id": "SOTF_12_01",
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "a111e0c0f051454d79dae6ee925899dd464ef3efa098ad6602ce903743c6b81e",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/black-mirror-water-a111e0c0f0-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/black-mirror-water-a111e0c0f0-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/black-mirror-water-a111e0c0f0-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/black-mirror-water-a111e0c0f0-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/black-mirror-water-a111e0c0f0-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/black-mirror-water-a111e0c0f0-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/black-mirror-water-a111e0c0f0-1600w.jpg"
+    }
+  },
+  {
+    "id": "fractured-shadow",
+    "public_filename": "fractured-shadow",
+    "title": "Origin Unknown",
+    "character": [],
+    "location": "unknown reflection",
+    "category": "omen",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "cover",
+    "position": "center",
+    "presentation": "environment",
+    "spoiler_level": "teaser",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "A lone figure faces floating black mirror shards and an impossible violet darkness with no readable face.",
+    "source_shot_id": "SOTF_12_12",
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "01b8696d0872226de01f5552602faf6d06b42e60ac5996b7edb2dd64a829f04b",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/fractured-shadow-01b8696d08-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/fractured-shadow-01b8696d08-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/fractured-shadow-01b8696d08-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/fractured-shadow-01b8696d08-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/fractured-shadow-01b8696d08-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/fractured-shadow-01b8696d08-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/fractured-shadow-01b8696d08-1600w.jpg"
+    }
+  },
+  {
+    "id": "partial-helmet",
+    "public_filename": "partial-helmet",
+    "title": "Partial Helmet",
+    "character": [],
+    "location": "ship workbench",
+    "category": "relic",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "cover",
+    "position": "center",
+    "presentation": "relic-card",
+    "spoiler_level": "safe",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": false,
+    "EX_or_extended": false,
+    "alt_text": "A small battered black helmet with red accents sits on a cluttered ship workbench beside crude controls.",
+    "source_shot_id": "SOTF_13_11",
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "625b28ce3008d1174a151845b2e3466c1f23276f962ac295f08d1956e4ec4253",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/partial-helmet-625b28ce30-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/partial-helmet-625b28ce30-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/partial-helmet-625b28ce30-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/partial-helmet-625b28ce30-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/partial-helmet-625b28ce30-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/partial-helmet-625b28ce30-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/partial-helmet-625b28ce30-1600w.jpg"
+    }
+  },
+  {
+    "id": "courier-ship",
+    "public_filename": "courier-ship",
+    "title": "Courier Ship",
+    "character": [],
+    "location": "Kath’Hadd shipyard",
+    "category": "vehicle",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "cover",
+    "position": "center",
+    "presentation": "cinematic-still",
+    "spoiler_level": "safe",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "A sleek black courier ship rests in a rain-soaked industrial yard with restrained crimson underlighting.",
+    "source_shot_id": "SOTF_17_04",
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "ded7873935b9d8831ffb9f143b17bab61bfbfdd827ec78266b867168286b2480",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/courier-ship-ded7873935-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/courier-ship-ded7873935-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/courier-ship-ded7873935-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/courier-ship-ded7873935-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/courier-ship-ded7873935-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/courier-ship-ded7873935-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/courier-ship-ded7873935-1600w.jpg"
+    }
+  },
+  {
+    "id": "zaebhen-gantry",
+    "public_filename": "zaebhen-gantry",
+    "title": "The Hunter Above",
+    "character": [
+      "Zae’Bhen"
+    ],
+    "location": "Kath’Hadd shipyard",
+    "category": "film-still",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "cover",
+    "position": "center",
+    "presentation": "cinematic-still",
+    "spoiler_level": "teaser",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "A distant horned hunter stands in silhouette on a high gantry above a rain-dark shipyard.",
+    "source_shot_id": "SOTF_17_09",
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "8949b08dfeb65766c72e292d3281c3391cae6ee2bfaec27016a9d3f109406e9f",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/zaebhen-gantry-8949b08dfe-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/zaebhen-gantry-8949b08dfe-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/zaebhen-gantry-8949b08dfe-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/zaebhen-gantry-8949b08dfe-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/zaebhen-gantry-8949b08dfe-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/zaebhen-gantry-8949b08dfe-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/zaebhen-gantry-8949b08dfe-1600w.jpg"
+    }
+  },
+  {
+    "id": "zaebhen-reveal",
+    "public_filename": "zaebhen-reveal",
+    "title": "Hunter. Blade. Choice.",
+    "character": [
+      "Zae’Bhen"
+    ],
+    "location": "Kath’Hadd shipyard",
+    "category": "film-still",
+    "orientation": "landscape",
+    "aspect": "landscape",
+    "fit": "cover",
+    "position": "center",
+    "presentation": "cinematic-still",
+    "spoiler_level": "teaser",
+    "hero_candidate": false,
+    "gallery_candidate": true,
+    "social_candidate": true,
+    "EX_or_extended": false,
+    "alt_text": "Zae’Bhen stands alone in black mechanical armor under rain and red industrial light.",
+    "source_shot_id": "SOTF_17_11",
+    "width": 1672,
+    "height": 941,
+    "source_sha256": "8ff0a3da0f251b08c6653a2136f975fb5f8735c0aa6228317625befec7a8cce7",
+    "variants": {
+      "avif": [
+        {
+          "width": 640,
+          "src": "/media/zaebhen-reveal-8ff0a3da0f-640w.avif"
+        },
+        {
+          "width": 1024,
+          "src": "/media/zaebhen-reveal-8ff0a3da0f-1024w.avif"
+        },
+        {
+          "width": 1600,
+          "src": "/media/zaebhen-reveal-8ff0a3da0f-1600w.avif"
+        }
+      ],
+      "webp": [
+        {
+          "width": 640,
+          "src": "/media/zaebhen-reveal-8ff0a3da0f-640w.webp"
+        },
+        {
+          "width": 1024,
+          "src": "/media/zaebhen-reveal-8ff0a3da0f-1024w.webp"
+        },
+        {
+          "width": 1600,
+          "src": "/media/zaebhen-reveal-8ff0a3da0f-1600w.webp"
+        }
+      ]
+    },
+    "fallback": {
+      "width": 1600,
+      "src": "/media/zaebhen-reveal-8ff0a3da0f-1600w.jpg"
+    }
+  }
+]

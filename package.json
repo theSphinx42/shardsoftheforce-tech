@@ -1,0 +1,16 @@
+{
+  "name": "shards-of-the-force-site",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "assets:process": "node scripts/process-assets.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/audit-site.mjs",
+    "dev": "npm run build && node scripts/serve.mjs",
+    "preview": "node scripts/serve.mjs"
+  }
+}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Shards of the Force fractured rose mark</title>
+  <rect width="64" height="64" rx="8" fill="#05070b"/>
+  <path d="M32 6 43 22 38 55 32 48 26 55 21 22Z" fill="#11131b" stroke="#a9a3a1" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M32 6 43 22 32 34Z" fill="#381322" stroke="#7c2532" stroke-width="1"/>
+  <path d="M32 6 21 22 32 34Z" fill="#171021"/>
+  <circle cx="32" cy="31" r="7" fill="#13060a" stroke="#9e2734" stroke-width="1.5"/>
+  <path d="M32 24c4 2 6 4 6 7-3 0-5 2-6 6-1-4-3-6-6-6 0-3 2-5 6-7Z" fill="#bf3343"/>
+  <path d="M32 20v22M18 31h28" stroke="#e9636f" stroke-width=".8" opacity=".65"/>
+</svg>

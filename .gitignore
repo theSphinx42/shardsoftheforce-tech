@@ -2,3 +2,6 @@
 .env
 .env.local
 *.local
+dist/
+screenshots/
+npm-debug.log*
