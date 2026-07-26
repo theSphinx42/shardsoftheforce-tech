@@ -138,6 +138,7 @@ body:not(.page-home) .site-header {
 }
 
 .brand {
+  position: relative;
   display: grid;
   grid-template-columns: auto auto;
   grid-template-rows: auto auto;
@@ -165,12 +166,18 @@ body:not(.page-home) .site-header {
 
 .brand__of {
   position: absolute;
-  margin: 1.18rem 0 0 4.35rem;
+  top: 50%;
+  right: 50%;
+  left: 0;
+  margin: 0;
+  transform: translateY(-50%);
   color: var(--crimson-bright);
   font-family: var(--body);
   font-size: .48rem;
   font-weight: 700;
   letter-spacing: .24em;
+  text-align: center;
+  white-space: nowrap;
 }
 
 .primary-nav {
@@ -2173,7 +2180,6 @@ h3 {
   }
 
   .brand__of {
-    margin: .97rem 0 0 3.55rem;
     font-size: .4rem;
   }
 
